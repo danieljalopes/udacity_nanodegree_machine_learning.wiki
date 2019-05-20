@@ -11,6 +11,13 @@ The above formula is used when the line is under the point.
 
 This formula is used when the line is above the point.
 
+You have to adapt the formula in order the line is positioned closer to the point.
+
+
+### Square Trick
+
+![](![square_trick](https://user-images.githubusercontent.com/6430446/58051692-cb4b0b00-7b4a-11e9-92c0-27c03d8f8d45.png))
+
 
 
 
